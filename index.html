@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SriVarsha | Premium Portfolio</title>
+    <meta name="description" content="SriVarsha's professional portfolio. Software Developer, Data Analyst, and Machine Learning Enthusiast. Check out my skills, education, certificates, and projects.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- PDF.js library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+</head>
+<body>
+
+    <!-- Loading Splash Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="logo-text">VR</span>
+            </div>
+            <div class="loader-bar-bg">
+                <div id="loader-bar" class="loader-bar"></div>
+            </div>
+            <p class="loader-status">Initializing experiences...</p>
+        </div>
+    </div>
+
+    <!-- Background Decorative Blobs -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="nav-logo">
+                <span class="logo-dot"></span>SriVarsha.<span>Reddy</span>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active" id="link-home">Home</a></li>
+                    <li><a href="#about" class="nav-link" id="link-about">About</a></li>
+                    <li><a href="#skills" class="nav-link" id="link-skills">Skills</a></li>
+                    <li><a href="#projects" class="nav-link" id="link-projects">Projects</a></li>
+                    <li><a href="#education" class="nav-link" id="link-education">Education</a></li>
+                    <li><a href="#certificates" class="nav-link" id="link-certificates">Certificates</a></li>
+                    <li><a href="#resume" class="nav-link" id="link-resume">Resume</a></li>
+                    <li><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                
+                <!-- Mobile Menu Button -->
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="home-section section-padding active-section">
+            <div class="container home-grid">
+                <!-- Left Side Details -->
+                <div class="home-info reveal-hidden">
+                    <span class="greetings">Welcome to my space</span>
+                    <h1 class="hero-name">SriVarsha </h1>
+                    <div class="typing-container">
+                        <span class="typed-static">I am a</span>
+                        <span id="typed-text" class="typed-text"></span>
+                        <span class="typed-cursor">|</span>
+                    </div>
+                    <p class="hero-desc">
+                        Computer Science undergraduate passionate about software development, data analytics, and machine learning. I enjoy building impactful applications and transforming data into meaningful insights.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary" id="btn-view-projects">
+                            <span class="btn-text">View Projects</span>
+                            <i class="fa-solid fa-arrow-right btn-icon"></i>
+                        </a>
+                        <a href="resume.pdf" download="SriVarsha_Resume.pdf" class="btn btn-outline" id="btn-download-resume-hero">
+                            <span class="btn-text">Download Resume</span>
+                            <i class="fa-solid fa-download btn-icon"></i>
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" id="hero-social-github" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" id="hero-social-linkedin" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:your-email@example.com" class="social-icon" id="hero-social-email" aria-label="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Side Profile Image -->
+                <div class="home-visual reveal-hidden">
+                    <div class="profile-frame-container">
+                        <div class="glow-ring glow-ring-1"></div>
+                        <div class="glow-ring glow-ring-2"></div>
+                        <div class="orbit-particle orbit-1"></div>
+                        <div class="orbit-particle orbit-2"></div>
+                        <div class="profile-image-wrapper">
+                            <img src="profile.jpeg" alt="SriVarsha" class="profile-img" id="img-profile">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-down-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                    <span class="scroll-text">Scroll Down</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding reveal-hidden">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get to know me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <!-- Left Intro Column -->
+                    <div class="about-intro">
+                        <p class="about-lead">
+                            I am a Computer Science undergraduate with a strong academic record and a passion for technology.
+                        </p>
+                        <p class="about-body">
+                            My interests include Software Development, Data Analytics, and Machine Learning. I enjoy solving real-world problems through data-driven solutions and scalable applications. My educational journey has equipped me with solid analytical skills, which I combine with algorithmic problem-solving to build clean, maintainable software systems.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-card glass-card">
+                                <span class="stat-num counter" data-target="9">0</span><span class="stat-num">.3</span>
+                                <span class="stat-label">B.Tech CGPA</span>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <span class="stat-num counter" data-target="95">0</span><span class="stat-num">%</span>
+                                <span class="stat-label">Intermediate</span>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <span class="stat-num counter" data-target="10">0</span>
+                                <span class="stat-label">SSC GPA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Highlights Grid -->
+                    <div class="about-highlights-grid">
+                        <div class="highlight-card glass-card" id="card-problem-solving">
+                            <div class="highlight-icon-wrapper">
+                                <i class="fa-solid fa-brain"></i>
+                            </div>
+                            <h3 class="highlight-title">Problem Solving</h3>
+                            <p class="highlight-text">Strong foundation in Data Structures, Algorithms, and logical analysis to resolve coding challenges efficiently.</p>
+                        </div>
+                        <div class="highlight-card glass-card" id="card-data-analysis">
+                            <div class="highlight-icon-wrapper">
+                                <i class="fa-solid fa-chart-column"></i>
+                            </div>
+                            <h3 class="highlight-title">Data Analysis</h3>
+                            <p class="highlight-text">Expertise in cleaning, processing, and visualising complex data to uncover insights and trends.</p>
+                        </div>
+                        <div class="highlight-card glass-card" id="card-machine-learning">
+                            <div class="highlight-icon-wrapper">
+                                <i class="fa-solid fa-microchip"></i>
+                            </div>
+                            <h3 class="highlight-title">Machine Learning</h3>
+                            <p class="highlight-text">Building and evaluating regression, classification, and ensemble models to predict future outcomes.</p>
+                        </div>
+                        <div class="highlight-card glass-card" id="card-web-dev">
+                            <div class="highlight-icon-wrapper">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <h3 class="highlight-title">Web Development</h3>
+                            <p class="highlight-text">Crafting responsive interfaces and robust server architectures using Django, HTML, CSS, and JS.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding reveal-hidden">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">What I work with</span>
+                    <h2 class="section-title">My Skills</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Programming Skills -->
+                    <div class="skills-category glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-terminal category-icon"></i>
+                            <h3 class="category-title">Programming</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-python skill-logo py-color"></i> Python</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-java skill-logo java-color"></i> Java</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-database skill-logo sql-color"></i> SQL</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-js skill-logo js-color"></i> JavaScript</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web Development Skills -->
+                    <div class="skills-category glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-code category-icon"></i>
+                            <h3 class="category-title">Web Development</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-leaf skill-logo django-color"></i> Django</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-html5 skill-logo html-color"></i> HTML</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-css3-alt skill-logo css-color"></i> CSS</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Data Analytics Skills -->
+                    <div class="skills-category glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-magnifying-glass-chart category-icon"></i>
+                            <h3 class="category-title">Data Analytics</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-chart-line skill-logo powerbi-color"></i> Power BI</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-regular fa-file-excel skill-logo excel-color"></i> Excel</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-file-code skill-logo pandas-color"></i> Pandas</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-calculator skill-logo numpy-color"></i> NumPy</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Machine Learning Skills -->
+                    <div class="skills-category glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-circle-nodes category-icon"></i>
+                            <h3 class="category-title">Machine Learning</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-gears skill-logo skl-color"></i> Scikit-Learn</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-broom skill-logo cleaning-color"></i> Data Cleaning</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-sliders skill-logo feature-color"></i> Feature Engineering</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-square-poll-vertical skill-logo evaluation-color"></i> Model Evaluation</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-progress="80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools Skills -->
+                    <div class="skills-category glass-card tools-full-width">
+                        <div class="category-header">
+                            <i class="fa-solid fa-wrench category-icon"></i>
+                            <h3 class="category-title">Tools & Environment</h3>
+                        </div>
+                        <div class="tools-flex">
+                            <div class="tool-badge glass-card" id="tool-git">
+                                <i class="fa-brands fa-git-alt git-icon"></i>
+                                <span>Git</span>
+                            </div>
+                            <div class="tool-badge glass-card" id="tool-github">
+                                <i class="fa-brands fa-github github-icon"></i>
+                                <span>GitHub</span>
+                            </div>
+                            <div class="tool-badge glass-card" id="tool-vscode">
+                                <i class="fa-solid fa-cubes vscode-icon"></i>
+                                <span>VS Code</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding reveal-hidden">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Showcasing my work</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card glass-card reveal-hidden" id="project-card-1">
+                        <div class="project-image-wrapper">
+                            <img src="project1.jpeg" alt="Two Factor Data Security Protection Mechanism for Cloud Storage System" class="project-img" id="img-project-1">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-link" aria-label="Open Project Page">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Two Factor Data Security Protection Mechanism for Cloud Storage System</h3>
+                            <p class="project-description">
+                                Developed a secure cloud storage system using two-factor authentication to protect sensitive data and enhance user security. Focused on safeguarding user credentials and utilizing dual verification protocols.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Security</span>
+                                <span class="tag">Cloud</span>
+                                <span class="tag">Cryptography</span>
+                                <span class="tag">Web</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="http://localhost:8080/two_factor/"" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" id="btn-project-1-demo">
+                                    <span>Live Demo </span>
+                                    <i class="fa-solid fa-play"></i>
+                                </a>
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" id="btn-project-1-code">
+                                    <span>GitHub</span>
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card glass-card reveal-hidden" id="project-card-2">
+                        <div class="project-image-wrapper">
+                            <img src="project2.jpeg" alt="Identifying Fraudulent Credit Card Transactions Using Ensemble Learning" class="project-img" id="img-project-2">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-link" aria-label="Open Project Page">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Identifying Fraudulent Credit Card Transactions Using Ensemble Learning</h3>
+                            <p class="project-description">
+                                Built an advanced machine learning model using ensemble techniques (Random Forest, Gradient Boosting) to detect fraudulent credit card transactions, successfully managing class imbalance and improving fraud detection metrics.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Machine Learning</span>
+                                <span class="tag">Data Analysis</span>
+                                <span class="tag">Ensemble Methods</span>
+                                <span class="tag">Python</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="http://127.0.0.1:8000/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" id="btn-project-2-demo">
+                                    <span>Live Demo</span>
+                                    <i class="fa-solid fa-play"></i>
+                                </a>
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline" id="btn-project-2-code">
+                                    <span>GitHub</span>
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section section-padding reveal-hidden">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Academic Milestones</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item reveal-hidden" id="edu-item-1">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <span class="timeline-badge">Present</span>
+                                <h3 class="timeline-degree">B.Tech in Computer Science</h3>
+                            </div>
+                            <p class="timeline-school"><i class="fa-solid fa-graduation-cap"></i> Undergrad University</p>
+                            <p class="timeline-details">Engaged in comprehensive study of Algorithms, Operating Systems, Database Management Systems, Data Science, and Machine Learning. Actively participating in technical societies and research projects.</p>
+                            <div class="timeline-grade">
+                                <span class="grade-label">Current CGPA:</span>
+                                <span class="grade-val highlight">9.3 / 10</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item reveal-hidden" id="edu-item-2">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <span class="timeline-badge">High School</span>
+                                <h3 class="timeline-degree">Intermediate Education (Class XII)</h3>
+                            </div>
+                            <p class="timeline-school"><i class="fa-solid fa-school"></i> Junior College</p>
+                            <p class="timeline-details">Major in Physics, Chemistry, and Mathematics (MPC). Participated in regional Olympiads and science symposiums, developing a deep analytical mindset.</p>
+                            <div class="timeline-grade">
+                                <span class="grade-label">Score:</span>
+                                <span class="grade-val highlight">956 / 1000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item reveal-hidden" id="edu-item-3">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <span class="timeline-badge">Secondary School</span>
+                                <h3 class="timeline-degree">Secondary School Certificate (Class X)</h3>
+                            </div>
+                            <p class="timeline-school"><i class="fa-solid fa-school"></i> High School</p>
+                            <p class="timeline-details">Studied general science, mathematics, social studies, and languages. Awarded certificate of academic excellence.</p>
+                            <div class="timeline-grade">
+                                <span class="grade-label">GPA:</span>
+                                <span class="grade-val highlight">10 / 10</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="certificates-section section-padding reveal-hidden">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Credentials & Achievements</span>
+                    <h2 class="section-title">Certificates</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <p class="section-desc">Click any credential below to expand and view the verified PDF document.</p>
+
+                <div class="certificates-grid">
+                    <!-- Certificate 1 -->
+                    <div class="certificate-card glass-card reveal-hidden" data-pdf="certificate1.pdf" data-title="Verified Achievement - Certificate 1" id="cert-card-1">
+                        <div class="cert-preview-container">
+                            <canvas id="cert-canvas-1" class="cert-canvas"></canvas>
+                            <div class="cert-loader"><div class="spinner"></div></div>
+                            <div class="cert-hover-overlay">
+                                <span class="overlay-btn"><i class="fa-solid fa-expand"></i> View Certificate</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="cert-title">Professional Training Certificate 1</h3>
+                            <p class="cert-meta"><i class="fa-solid fa-calendar-days"></i> Verification Verified</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="certificate-card glass-card reveal-hidden" data-pdf="certificate2.pdf" data-title="Verified Achievement - Certificate 2" id="cert-card-2">
+                        <div class="cert-preview-container">
+                            <canvas id="cert-canvas-2" class="cert-canvas"></canvas>
+                            <div class="cert-loader"><div class="spinner"></div></div>
+                            <div class="cert-hover-overlay">
+                                <span class="overlay-btn"><i class="fa-solid fa-expand"></i> View Certificate</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="cert-title">Technical Skills Course 2</h3>
+                            <p class="cert-meta"><i class="fa-solid fa-calendar-days"></i> Verification Verified</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 3 -->
+                    <div class="certificate-card glass-card reveal-hidden" data-pdf="certificate3.pdf" data-title="Verified Achievement - Certificate 3" id="cert-card-3">
+                        <div class="cert-preview-container">
+                            <canvas id="cert-canvas-3" class="cert-canvas"></canvas>
+                            <div class="cert-loader"><div class="spinner"></div></div>
+                            <div class="cert-hover-overlay">
+                                <span class="overlay-btn"><i class="fa-solid fa-expand"></i> View Certificate</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="cert-title">Academic Specialization 3</h3>
+                            <p class="cert-meta"><i class="fa-solid fa-calendar-days"></i> Verification Verified</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="resume-section section-padding reveal-hidden">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Credentials</span>
+                    <h2 class="section-title">Resume</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="resume-container">
+                    <div class="resume-card glass-card reveal-hidden" id="resume-main-card">
+                        <!-- Left Side: Interactive Preview Canvas -->
+                        <div class="resume-preview-panel">
+                            <div class="resume-canvas-wrapper">
+                                <canvas id="resume-canvas" class="resume-canvas"></canvas>
+                                <div class="resume-loader"><div class="spinner"></div></div>
+                            </div>
+                            <div class="resume-preview-overlay">
+                                <button class="btn btn-sm btn-primary" id="btn-fullscreen-resume" aria-label="Fullscreen Resume">
+                                    <i class="fa-solid fa-expand"></i> Fullscreen Preview
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Right Side: Details & Actions -->
+                        <div class="resume-details-panel">
+                            <div class="resume-icon"><i class="fa-regular fa-file-pdf"></i></div>
+                            <h3 class="resume-card-title">Curriculum Vitae</h3>
+                            <p class="resume-desc">
+                                Download my latest resume to learn more about my skills, projects, and academic achievements. This document details my engineering coursework, algorithms expertise, and data analysis experience.
+                            </p>
+                            <div class="resume-actions-grid">
+                                <a href="resume.pdf" download="SriVarsha_Resume.pdf" class="btn btn-primary btn-block" id="btn-download-resume-card" target="_blank">
+                                    <span>Download Resume</span>
+                                    <i class="fa-solid fa-download"></i>
+                                </a>
+                                <button class="btn btn-outline btn-block" id="btn-view-resume-card">
+                                    <span>View PDF Inline</span>
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding reveal-hidden">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get in touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left Column: Info Cards -->
+                    <div class="contact-info-panel reveal-hidden" id="contact-info-panel">
+                        <div class="info-item glass-card">
+                            <div class="info-icon-box">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="info-text">
+                                <span class="info-label">Email Me</span>
+                                <a href="mailto:baddamsrivarshareddy@gmail.com" class="info-link" id="contact-email">baddamsrivarshareddy@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item glass-card">
+                            <div class="info-icon-box">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="info-text">
+                                <span class="info-label">Location</span>
+                                <span class="info-val">India</span>
+                            </div>
+                        </div>
+
+                        <div class="info-item glass-card">
+                            <div class="info-icon-box">
+                                <i class="fa-solid fa-hashtag"></i>
+                            </div>
+                            <div class="info-text">
+                                <span class="info-label">Connect Socially</span>
+                                <div class="contact-socials">
+                                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-social-btn" id="contact-social-github" aria-label="GitHub">
+                                        <i class="fa-brands fa-github"></i>
+                                    </a>
+                                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-social-btn" id="contact-social-linkedin" aria-label="LinkedIn">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Interactive Form -->
+                    <div class="contact-form-panel glass-card reveal-hidden" id="contact-form-panel">
+                        <form id="contact-form" novalidate>
+                            <div class="form-grid">
+                                <div class="form-group floating-group">
+                                    <input type="text" id="form-name" class="form-control" required placeholder=" ">
+                                    <label for="form-name" class="floating-label">Your Name</label>
+                                    <span class="error-msg" id="error-name">Name is required</span>
+                                    <span class="input-focus-line"></span>
+                                </div>
+
+                                <div class="form-group floating-group">
+                                    <input type="email" id="form-email" class="form-control" required placeholder=" ">
+                                    <label for="form-email" class="floating-label">Your Email</label>
+                                    <span class="error-msg" id="error-email">Please enter a valid email</span>
+                                    <span class="input-focus-line"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group floating-group">
+                                <input type="text" id="form-subject" class="form-control" required placeholder=" ">
+                                <label for="form-subject" class="floating-label">Subject</label>
+                                <span class="error-msg" id="error-subject">Subject is required</span>
+                                <span class="input-focus-line"></span>
+                            </div>
+
+                            <div class="form-group floating-group">
+                                <textarea id="form-message" class="form-control textarea-control" rows="5" required placeholder=" "></textarea>
+                                <label for="form-message" class="floating-label">Message</label>
+                                <span class="error-msg" id="error-message">Message cannot be empty</span>
+                                <span class="input-focus-line"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block btn-submit" id="btn-submit-contact">
+                                <span class="submit-text">Send Message</span>
+                                <i class="fa-regular fa-paper-plane submit-icon"></i>
+                            </button>
+                        </form>
+
+                        <!-- Success Overlay -->
+                        <div class="form-success-overlay" id="form-success-overlay">
+                            <div class="success-content">
+                                <div class="success-checkmark-box">
+                                    <div class="checkmark-circle"></div>
+                                    <i class="fa-solid fa-check checkmark-icon"></i>
+                                </div>
+                                <h3 class="success-title">Message Sent!</h3>
+                                <p class="success-desc">Thank you for reaching out, SriVarsha will get back to you shortly.</p>
+                                <button class="btn btn-sm btn-primary" id="btn-success-close">Send Another</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <p class="copyright">Copyright &copy; 2026 SriVarsha . All rights reserved.</p>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:your-email@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Glassmorphic Lightbox Modal (For certificates & full resume view) -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+        <div class="lightbox-dialog glass-card">
+            <!-- Header -->
+            <div class="lightbox-header">
+                <h3 class="lightbox-title" id="lightbox-title">Certificate Preview</h3>
+                <button class="lightbox-close" id="lightbox-close" aria-label="Close modal">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            
+            <!-- Body -->
+            <div class="lightbox-body">
+                <div class="lightbox-canvas-wrapper" id="lightbox-canvas-wrapper">
+                    <canvas id="lightbox-canvas" class="lightbox-canvas"></canvas>
+                    <div class="lightbox-loader" id="lightbox-loader"><div class="spinner"></div></div>
+                </div>
+            </div>
+
+            <!-- Footer / Controls -->
+            <div class="lightbox-footer">
+                <div class="lightbox-controls">
+                    <button class="btn-control" id="lightbox-prev" aria-label="Previous Page">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <span class="lightbox-page-num" id="lightbox-page-info">Page 1 of 1</span>
+                    <button class="btn-control" id="lightbox-next" aria-label="Next Page">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <div class="lightbox-actions">
+                    <button class="btn-control zoom-btn" id="lightbox-zoom-out" aria-label="Zoom Out">
+                        <i class="fa-solid fa-magnifying-glass-minus"></i>
+                    </button>
+                    <span class="lightbox-zoom-text" id="lightbox-zoom-val">100%</span>
+                    <button class="btn-control zoom-btn" id="lightbox-zoom-in" aria-label="Zoom In">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </button>
+                    <div class="control-divider"></div>
+                    <a href="#" download class="btn btn-sm btn-primary" id="lightbox-download">
+                        <span>Download</span>
+                        <i class="fa-solid fa-download"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Main Logic Script -->
+    <script src="script.js"></script>
+</body>
+</html>
